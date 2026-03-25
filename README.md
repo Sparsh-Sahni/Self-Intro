@@ -1,3 +1,8 @@
+Here is my self-introduction video link: https://drive.google.com/file/d/1YwfRlG-XmOURT_JipRkRuR5v2mgKHQHc/view?usp=sharing
+
+
+My self-introduction transcript is as follows : 
+
 My name is Sparsh Sahni, and I am currently pursuing my B.Tech in Computer Science and Engineering from VIT Bhopal University, where I have maintained a CGPA of 8.0. 
 I come from a strong academic background, having completed my schooling at Amity International School, Gurgaon, with 93% in Class X and 80% in Class XII with a PCM stream.
 
